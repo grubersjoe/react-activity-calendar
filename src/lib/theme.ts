@@ -71,7 +71,7 @@ function validateThemeInput(input: ThemeInput, numberOfLevels: number) {
   }
 }
 
-function resolveColorScale(colors: Array<Color>, levels: Levels): Array<Color> {
+function resolveColorScale(colors: Color[], levels: Levels): Color[] {
   if (colors.length === levels.maxLevel - levels.minLevel + 1) {
     return colors
   }
@@ -86,7 +86,7 @@ function resolveColorScale(colors: Array<Color>, levels: Levels): Array<Color> {
 function calcColorScale(
   [colorNeg, colorZero, colorPos]: [Color, Color, Color],
   { minLevel, maxLevel }: Levels,
-): Array<Color> {
+): Color[] {
   return range(minLevel, maxLevel + 1).map(i => {
     if (i < 0) {
       if (i === minLevel) {
@@ -94,7 +94,7 @@ function calcColorScale(
       }
 
       const pos = (1 - i / minLevel) * 100
-      return `color-mix(in oklab, ${colorZero} ${parseFloat(pos.toFixed(2))}%, ${colorNeg})`
+      return `color-mix(in oklab, ${colorZero} ${Number(pos.toFixed(2))}%, ${colorNeg})`
     }
 
     if (i === 0) {
@@ -107,14 +107,14 @@ function calcColorScale(
     }
 
     const pos = (i / maxLevel) * 100
-    return `color-mix(in oklab, ${colorPos} ${parseFloat(pos.toFixed(2))}%, ${colorZero})`
+    return `color-mix(in oklab, ${colorPos} ${Number(pos.toFixed(2))}%, ${colorZero})`
   })
 }
 
-function isPair<T>(val: Array<T>): val is [T, T] {
+function isPair<T>(val: T[]): val is [T, T] {
   return val.length === 2
 }
 
-function isTriple<T>(val: Array<T>): val is [T, T, T] {
+function isTriple<T>(val: T[]): val is [T, T, T] {
   return val.length === 3
 }

@@ -422,7 +422,7 @@ export const EventHandlers: Story = {
           alert(JSON.stringify(activity))
         },
         onMouseEnter: () => {
-          // eslint-disable-next-line no-console
+          // oxlint-disable-next-line no-console
           console.log('on mouse enter')
         },
       }),
@@ -745,7 +745,7 @@ export const ContainerRef: Story = {
     const calendarRef = useRef<HTMLElement>(null)
 
     useEffect(() => {
-      // eslint-disable-next-line no-console
+      // oxlint-disable-next-line no-console
       console.log('calendar ref', calendarRef)
     }, [calendarRef])
 
@@ -759,6 +759,6 @@ export const ContainerRef: Story = {
   },
 }
 
-const Stack = ({ children, gap = '3rem' }: { children: Array<ReactElement>; gap?: string }) => (
+const Stack = ({ children, gap = '3rem' }: { children: ReactElement[]; gap?: string }) => (
   <div style={{ display: 'flex', flexDirection: 'column', gap }}>{children}</div>
 )

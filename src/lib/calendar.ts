@@ -28,7 +28,7 @@ export function validateLevels({ minLevel, maxLevel }: Levels) {
   }
 }
 
-export function validateActivities(activities: Array<Activity>, { minLevel, maxLevel }: Levels) {
+export function validateActivities(activities: Activity[], { minLevel, maxLevel }: Levels) {
   if (activities.length === 0) {
     throw new Error('Activity data must not be empty.')
   }
@@ -51,10 +51,10 @@ export function validateActivities(activities: Array<Activity>, { minLevel, maxL
 }
 
 export function groupByWeeks(
-  activities: Array<Activity>,
+  activities: Activity[],
   weekStart: DayIndex = 0, // 0 = Sunday
   emptyLevel = 0,
-): Array<Week> {
+): Week[] {
   const normalizedActivities = fillHoles(activities, emptyLevel)
 
   // Determine the first date of the calendar. If the first date is not the
@@ -67,9 +67,9 @@ export function groupByWeeks(
   // To correctly group activities by week, it is necessary to left-pad the list
   // because the first date might not be the set start weekday.
   const paddedActivities = [
-    ...(Array(differenceInCalendarDays(firstDate, firstCalendarDate)).fill(
-      undefined,
-    ) as Array<Activity>),
+    ...Array.from<Activity>({
+      length: differenceInCalendarDays(firstDate, firstCalendarDate),
+    }),
     ...normalizedActivities,
   ]
 
@@ -85,10 +85,10 @@ export function groupByWeeks(
  * The calendar expects a continuous sequence of days,
  * so fill gaps with empty activity data.
  */
-function fillHoles(activities: Array<Activity>, emptyLevel: number): Array<Activity> {
+function fillHoles(activities: Activity[], emptyLevel: number): Activity[] {
   const calendar = new Map(activities.map(a => [a.date, a]))
   const firstActivity = activities[0] as Activity
-  const lastActivity = activities[activities.length - 1] as Activity
+  const lastActivity = activities.at(-1) as Activity
 
   return eachDayOfInterval({
     start: parseISO(firstActivity.date),
@@ -96,15 +96,13 @@ function fillHoles(activities: Array<Activity>, emptyLevel: number): Array<Activ
   }).map(day => {
     const date = formatISO(day, { representation: 'date' })
 
-    if (calendar.has(date)) {
-      return calendar.get(date) as Activity
-    }
-
-    return {
-      date,
-      count: 0,
-      level: emptyLevel,
-    }
+    return (
+      calendar.get(date) ?? {
+        date,
+        count: 0,
+        level: emptyLevel,
+      }
+    )
   })
 }
 
@@ -120,7 +118,7 @@ export function getEmptyLevel({ minLevel, maxLevel }: Levels): number {
   return Math.max(minLevel, Math.min(0, maxLevel))
 }
 
-export function generateEmptyData(emptyLevel = 0): Array<Activity> {
+export function generateEmptyData(emptyLevel = 0): Activity[] {
   const year = new Date().getFullYear()
   const days = eachDayOfInterval({
     start: new Date(year, 0, 1),
@@ -155,7 +153,7 @@ export function generateTestData(args?: {
   interval?: { start: Date; end: Date }
   minLevel?: number
   maxLevel?: number
-}): Array<Activity> {
+}): Activity[] {
   const minLevel = args?.minLevel ?? 0
   const maxLevel = args?.maxLevel ?? 4
 
@@ -187,7 +185,7 @@ function whiteNoise(
   min: number,
   max: number,
   transformFn: (v: number) => number = v => v,
-): Array<number> {
+): number[] {
   const seed = 54321
   const random = mulberry32(seed)
 

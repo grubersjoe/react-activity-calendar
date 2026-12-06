@@ -5,7 +5,7 @@ export default defineConfig({
   testDir: './tests',
   outputDir: '.playwright',
   fullyParallel: true,
-  forbidOnly: !!process.env.CI,
+  forbidOnly: Boolean(process.env.CI),
   workers: 2,
   reporter: [
     ['list'],

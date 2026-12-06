@@ -9,11 +9,11 @@ describe('getMonthLabels', () => {
   })
 
   it('throws if a week has no activity defined', () => {
-    const weeks = [Array(7).fill(undefined)] as Array<Week>
+    const weeks: Week[] = [Array.from<undefined>({ length: 7 })]
 
     expect(() => {
       expect(getMonthLabels(weeks)).toStrictEqual([])
-    }).toThrow()
+    }).toThrow('Week 1 is empty')
   })
 
   it('returns correct month labels', () => {
@@ -80,7 +80,7 @@ describe('getMonthLabels', () => {
 })
 
 describe('initWeekdayLabels', () => {
-  const days: Array<DayIndex> = [0, 1, 2, 3, 4, 5, 6]
+  const days: DayIndex[] = [0, 1, 2, 3, 4, 5, 6]
 
   it.each([[undefined], [false]])('should return false for `%p` as input', input => {
     for (const weekStart of days) {
@@ -107,8 +107,8 @@ describe('initWeekdayLabels', () => {
       const actual = initWeekdayLabels(true, weekStart as DayIndex)
 
       expect(actual.shouldShow).toBe(true)
-      for (const weekStart of days) {
-        expect(actual.byDayIndex(weekStart)).toBe(expected[weekStart])
+      for (const dayIndex of days) {
+        expect(actual.byDayIndex(dayIndex)).toBe(expected[dayIndex])
       }
     },
   )

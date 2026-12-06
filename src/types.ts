@@ -11,7 +11,7 @@ export type Levels = {
   maxLevel: number
 }
 
-export type Week = Array<Activity | undefined>
+export type Week = (Activity | undefined)[]
 export type DayIndex = 0 | 1 | 2 | 3 | 4 | 5 | 6 // 0 = Sunday, 1 = Monday etc.
 export type DayName = 'sun' | 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat'
 
@@ -21,8 +21,8 @@ export type WeekdayLabels = {
 }
 
 export type Labels = Partial<{
-  months: Array<string>
-  weekdays: Array<string>
+  months: string[]
+  weekdays: string[]
   totalCount: string
   legend: Partial<{
     less: string
@@ -33,19 +33,19 @@ export type Labels = Partial<{
 export type Color = string
 
 export type Theme = {
-  light: Array<Color>
-  dark: Array<Color>
+  light: Color[]
+  dark: Color[]
 }
 
 // Require that at least one color scheme is passed.
 export type ThemeInput =
   | {
-      light: Array<Color>
-      dark?: Array<Color>
+      light: Color[]
+      dark?: Color[]
     }
   | {
-      light?: Array<Color>
-      dark: Array<Color>
+      light?: Color[]
+      dark: Color[]
     }
 
 export type ColorScheme = 'light' | 'dark'

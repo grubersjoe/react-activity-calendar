@@ -33,11 +33,11 @@ type MonthLabel = {
 }
 
 export function getMonthLabels(
-  weeks: Array<Week>,
-  monthNames: Array<string> = defaultMonthLabels,
-): Array<MonthLabel> {
+  weeks: Week[],
+  monthNames: string[] = defaultMonthLabels,
+): MonthLabel[] {
   return weeks
-    .reduce<Array<MonthLabel>>((labels, week, weekIndex) => {
+    .reduce<MonthLabel[]>((labels, week, weekIndex) => {
       const firstActivity = week.find(activity => activity !== undefined)
 
       if (!firstActivity) {
@@ -51,10 +51,10 @@ export function getMonthLabels(
         throw new Error(`Unexpected error: undefined month label for ${monthName}.`)
       }
 
-      const prevLabel = labels[labels.length - 1]
+      const prevLabel = labels.at(-1)
 
       if (weekIndex === 0 || prevLabel?.label !== month) {
-        return [...labels, { weekIndex, label: month }]
+        labels.push({ weekIndex, label: month })
       }
 
       return labels
@@ -81,7 +81,7 @@ export function getMonthLabels(
 }
 
 export function maxWeekdayLabelWidth(
-  labels: Array<string>,
+  labels: string[],
   showWeekdayLabel: WeekdayLabels,
   fontSize: number,
 ): number {
@@ -122,13 +122,15 @@ export function calcTextDimensions(text: string, fontSize: number) {
   const textNode = document.createElementNS(namespace, 'text')
   textNode.textContent = text
 
-  svg.appendChild(textNode)
-  document.body.appendChild(svg)
+  svg.append(textNode)
+  document.body.append(svg)
   const boundingBox = textNode.getBBox()
+  svg.remove()
 
-  document.body.removeChild(svg)
-
-  return { width: boundingBox.width, height: boundingBox.height }
+  return {
+    width: boundingBox.width,
+    height: boundingBox.height,
+  }
 }
 
 export function initWeekdayLabels(
@@ -144,14 +146,12 @@ export function initWeekdayLabels(
   // Default: Show every second day of the week.
   if (input === true) {
     return {
-      byDayIndex: index => {
-        return ((7 + index - weekStart) % 7) % 2 !== 0
-      },
+      byDayIndex: index => ((7 + index - weekStart) % 7) % 2 !== 0,
       shouldShow: true,
     }
   }
 
-  const indexed: Array<boolean> = []
+  const indexed: boolean[] = []
   for (const name of input) {
     const index = dayNameToIndex[name.toLowerCase() as DayName]
     indexed[index] = true

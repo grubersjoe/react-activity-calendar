@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import type { Levels, Theme, ThemeInput } from '../types'
+import type { Color, Levels, Theme, ThemeInput } from '../types'
 import { createTheme } from './theme'
 
 describe('createTheme', () => {
@@ -39,12 +39,16 @@ describe('createTheme', () => {
 
   it('throws an error if input is not an object', () => {
     // @ts-expect-error test invalid input
-    expect(() => createTheme('invalid')).toThrow()
+    expect(() => createTheme('invalid')).toThrow(
+      'The theme object must contain at least one of the fields "light" and "dark"',
+    )
   })
 
   it('throws an error if neither "light" or "dark" inputs are set', () => {
     // @ts-expect-error test invalid input
-    expect(() => createTheme({})).toThrow()
+    expect(() => createTheme({})).toThrow(
+      'The theme object must contain at least one of the fields "light" and "dark"',
+    )
   })
 
   it('throws an error if too few colors are passed', () => {
@@ -55,18 +59,18 @@ describe('createTheme', () => {
         },
         { minLevel: 0, maxLevel: 2 },
       ),
-    ).toThrow()
+    ).toThrow('theme.light must contain exactly 2 or 3 or 3 colors, 1 passed.')
   })
 
   it('throws an error if too many colors are passed', () => {
     expect(() =>
       createTheme(
         {
-          dark: Array(5).fill('green'),
+          dark: Array.from<Color>({ length: 5 }).fill('green'),
         },
         { minLevel: 0, maxLevel: 3 },
       ),
-    ).toThrow()
+    ).toThrow('theme.dark must contain exactly 2 or 3 or 4 colors, 5 passed.')
   })
 
   it('uses default dark color scale if undefined in input', () => {
@@ -97,7 +101,7 @@ describe('createTheme', () => {
       createTheme({
         dark: ['#333', '🙃'],
       }),
-    ).toThrow()
+    ).toThrow('Invalid color')
   })
 
   it('returns the same theme for explicit inputs', () => {
@@ -231,14 +235,11 @@ describe('createTheme', () => {
         ],
       },
     ],
-  ] satisfies Array<[Levels, Theme]>)(
-    'calculates color scales for levels %s',
-    (levels, expected) => {
-      const input: ThemeInput = {
-        light: ['hsl(0, 0%, 92%)', 'hsl(0, 0%, 26%)'],
-        dark: ['hsl(0, 0%, 22%)', 'hsl(0, 0%, 92%)'],
-      }
-      expect(createTheme(input, levels)).toStrictEqual(expected)
-    },
-  )
+  ] satisfies [Levels, Theme][])('calculates color scales for levels %s', (levels, expected) => {
+    const input: ThemeInput = {
+      light: ['hsl(0, 0%, 92%)', 'hsl(0, 0%, 26%)'],
+      dark: ['hsl(0, 0%, 22%)', 'hsl(0, 0%, 92%)'],
+    }
+    expect(createTheme(input, levels)).toStrictEqual(expected)
+  })
 })

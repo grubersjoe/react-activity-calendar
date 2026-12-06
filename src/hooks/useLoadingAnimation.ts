@@ -30,12 +30,12 @@ export function useLoadingAnimation(zeroColor: string, colorScheme: ColorScheme)
       setLoaded(true)
     }
 
-    document.head.appendChild(style)
+    document.head.append(style)
     style.addEventListener('load', handleLoad)
 
     return () => {
-      document.head.removeChild(style)
       style.removeEventListener('load', handleLoad)
+      style.remove()
       setLoaded(false)
     }
   }, [zeroColor, colorScheme, animationName])

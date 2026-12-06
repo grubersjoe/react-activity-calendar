@@ -65,7 +65,7 @@ export type Props = {
    *   level: 3
    * }
    */
-  data: Array<Activity>
+  data: Activity[]
   /**
    * Margin between blocks in pixels.
    */
@@ -143,7 +143,7 @@ export type Props = {
    *
    * @example ['mon', 'wed', 'fri']
    */
-  showWeekdayLabels?: boolean | Array<DayName>
+  showWeekdayLabels?: boolean | DayName[]
   /**
    * Style object to pass to the component container.
    */
@@ -221,9 +221,9 @@ export const ActivityCalendar = forwardRef<HTMLElement, Props>(
       showMonthLabels = true,
       showTotalCount = true,
       showWeekdayLabels = false,
-      style: styleProp = {},
+      style: styleProp,
       theme: themeProp,
-      tooltips = {},
+      tooltips,
       weekStart = 0, // Sunday
     },
     ref,
@@ -321,7 +321,7 @@ export const ActivityCalendar = forwardRef<HTMLElement, Props>(
 
             return (
               <Fragment key={activity.date}>
-                {tooltips.activity ? (
+                {tooltips?.activity ? (
                   <Suspense fallback={renderedBlock}>
                     <Tooltip
                       text={tooltips.activity.text(activity)}
@@ -400,7 +400,7 @@ export const ActivityCalendar = forwardRef<HTMLElement, Props>(
 
                 return (
                   <Fragment key={level}>
-                    {tooltips.colorLegend ? (
+                    {tooltips?.colorLegend ? (
                       <Suspense fallback={renderedColorLegend}>
                         <Tooltip
                           text={tooltips.colorLegend.text(level)}

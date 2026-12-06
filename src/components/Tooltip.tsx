@@ -59,7 +59,7 @@ export function Tooltip({
       flip(),
       offset(offsetProp),
       shift({ padding: 8 }),
-      withArrow ? arrow({ element: arrowRef }) : null, // eslint-disable-line react-hooks/refs
+      withArrow ? arrow({ element: arrowRef }) : null, // oxlint-disable-line react/refs
     ],
     whileElementsMounted: autoUpdate,
   })
