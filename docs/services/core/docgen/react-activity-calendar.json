@@ -1,0 +1,862 @@
+{
+  "components": {
+    "react-activity-calendar": {
+      "id": "react-activity-calendar",
+      "path": "./src/components/ActivityCalendar.stories.tsx",
+      "name": "ActivityCalendar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActivityCalendar",
+        "exportName": "ActivityCalendar",
+        "filePath": "src/components/ActivityCalendar.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "Activity[]",
+              "element": {
+                "name": "Activity"
+              }
+            },
+            "description": "List of calendar entries. Each Activity object requires an ISO 8601 date\nstring in the `yyyy-MM-dd` format, a `count` property indicating the amount\nof tracked data, and a `level` property in the range `[minLevel, maxLevel]`\nrepresenting activity intensity. By default, `minLevel` is 0 and `maxLevel`\nis 4, resulting in five activity levels.\n\nDates without corresponding entries have count 0 and use the activity\nlevel closest to zero within [minLevel, maxLevel].\nThis allows you to set arbitrary start and end dates for the calendar by\npassing empty entries as the first and last items.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "blockMargin": {
+            "name": "blockMargin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Margin between blocks in pixels.",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "blockRadius": {
+            "name": "blockRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Border radius of blocks in pixels.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "blockSize": {
+            "name": "blockSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Block size in pixels.",
+            "defaultValue": {
+              "value": "12"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class name to add to the component container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "colorScheme": {
+            "name": "colorScheme",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "Use the `'light'` or `'dark'` color scheme instead of the system one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "fontSize": {
+            "name": "fontSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Font size for text in pixels.",
+            "defaultValue": {
+              "value": "14"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "labels": {
+            "name": "labels",
+            "required": false,
+            "type": {
+              "name": "Partial<{ months: string[]; weekdays: string[]; totalCount: string; legend: Partial<{ less: string; more: string; }>; }>"
+            },
+            "description": "Localization strings for all calendar labels.\n`totalCount` supports the placeholders `{{count}}` and `{{year}}`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "maxLevel": {
+            "name": "maxLevel",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum activity level, 4 by default.",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "minLevel": {
+            "name": "minLevel",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum activity level, 0 by default.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Toggle to display the calendar loading state. The `data` property is\nignored if set.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "renderBlock": {
+            "name": "renderBlock",
+            "required": false,
+            "type": {
+              "name": "(block: BlockElement, activity: Activity) => ReactElement<unknown, string | JSXElementConstructor<any>>"
+            },
+            "description": "Render prop for calendar blocks (activities). Useful to attach event\nhandlers or to wrap the element with a link. Use `React.cloneElement` to\npass additional props to the element if necessary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "renderColorLegend": {
+            "name": "renderColorLegend",
+            "required": false,
+            "type": {
+              "name": "(block: BlockElement, level: number) => ReactElement<unknown, string | JSXElementConstructor<any>>"
+            },
+            "description": "Render prop for color legend blocks. Use `React.cloneElement` to pass\nadditional props to the element if necessary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "showColorLegend": {
+            "name": "showColorLegend",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Toggle to hide the color legend below the calendar.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "showMonthLabels": {
+            "name": "showMonthLabels",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Toggle to hide the month labels above the calendar.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "showTotalCount": {
+            "name": "showTotalCount",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Toggle to hide the total count below the calendar.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "showWeekdayLabels": {
+            "name": "showWeekdayLabels",
+            "required": false,
+            "type": {
+              "name": "boolean | DayName[] | undefined"
+            },
+            "description": "Toggle to show weekday labels left to the calendar.\nAlternatively, provide an array of ISO 8601 weekday names to display.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style object to pass to the component container.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "theme": {
+            "name": "theme",
+            "required": false,
+            "type": {
+              "name": "ThemeInput | undefined"
+            },
+            "description": "Set the calendar colors for the light and dark color schemes. Provide\nthe colors for all activity levels per scheme explicitly or specify two\ncolors (the zero and maximum intensity) to calculate a scale automatically.\nThe number of activity levels is controlled by the `minLevel` and\n`maxLevel` props.\nIf you have negative activity levels, you can also pass three colors,\nrepresenting the negative, zero, and positive levels, to calculate a\ncorresponding scale. For explicit themes the color count must match the\nnumber of activity levels. Colors can be specified in any valid CSS format.\n\nFor undefined color schemes the default theme is used. By default, the\ncurrent system color scheme is applied, but you can enforce a specific\nscheme with the `colorScheme` prop.\n\nExample:\n\n```tsx\n<ActivityCalendar\n  data={data}\n  theme={{\n    light: ['hsl(0, 0%, 92%)', 'firebrick'],\n    dark: ['#333', 'rgb(214, 16, 174)'],\n  }}\n/>\n```",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "tooltips": {
+            "name": "tooltips",
+            "required": false,
+            "type": {
+              "name": "{ activity?: (TooltipConfig & { text: (activity: Activity) => string; }) | undefined; colorLegend?: (TooltipConfig & { text: (level: number) => string; }) | undefined; }"
+            },
+            "description": "Tooltips to display when hovering over activity blocks or the color legend\nbelow the calendar.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "weekStart": {
+            "name": "weekStart",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "0 | 1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Index of day to be used as the week start. 0 represents Sunday.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/ActivityCalendar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ActivityCalendar.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "List of calendar entries. Each Activity object requires an ISO 8601 date\nstring in the `yyyy-MM-dd` format, a `count` property indicating the amount\nof tracked data, and a `level` property in the range `[minLevel, maxLevel]`\nrepresenting activity intensity. By default, `minLevel` is 0 and `maxLevel`\nis 4, resulting in five activity levels.\n\nDates without corresponding entries have count 0 and use the activity\nlevel closest to zero within [minLevel, maxLevel].\nThis allows you to set arbitrary start and end dates for the calendar by\npassing empty entries as the first and last items.",
+          "type": {
+            "required": true,
+            "raw": "Activity[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Activity"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Activity[]"
+            }
+          }
+        },
+        "blockMargin": {
+          "name": "blockMargin",
+          "description": "Margin between blocks in pixels.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "blockRadius": {
+          "name": "blockRadius",
+          "description": "Border radius of blocks in pixels.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "blockSize": {
+          "name": "blockSize",
+          "description": "Block size in pixels.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "12"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class name to add to the component container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "colorScheme": {
+          "name": "colorScheme",
+          "description": "Use the `'light'` or `'dark'` color scheme instead of the system one.",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            }
+          }
+        },
+        "fontSize": {
+          "name": "fontSize",
+          "description": "Font size for text in pixels.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "14"
+            }
+          }
+        },
+        "labels": {
+          "name": "labels",
+          "description": "Localization strings for all calendar labels.\n`totalCount` supports the placeholders `{{count}}` and `{{year}}`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<{ months: string[]; weekdays: string[]; totalCount: string; legend: Partial<{ less: string; more: string; }>; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<{ months: string[]; weekdays: string[]; totalCount: string; legend: Partial<{ less: string; more: string; }>; }>"
+            }
+          }
+        },
+        "maxLevel": {
+          "name": "maxLevel",
+          "description": "Maximum activity level, 4 by default.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "minLevel": {
+          "name": "minLevel",
+          "description": "Minimum activity level, 0 by default.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "Toggle to display the calendar loading state. The `data` property is\nignored if set.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "renderBlock": {
+          "name": "renderBlock",
+          "description": "Render prop for calendar blocks (activities). Useful to attach event\nhandlers or to wrap the element with a link. Use `React.cloneElement` to\npass additional props to the element if necessary.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(block: BlockElement, activity: Activity) => ReactElement<unknown, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "(block: BlockElement, activity: Activity) => ReactElement<unknown, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "renderColorLegend": {
+          "name": "renderColorLegend",
+          "description": "Render prop for color legend blocks. Use `React.cloneElement` to pass\nadditional props to the element if necessary.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(block: BlockElement, level: number) => ReactElement<unknown, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "(block: BlockElement, level: number) => ReactElement<unknown, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "showColorLegend": {
+          "name": "showColorLegend",
+          "description": "Toggle to hide the color legend below the calendar.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showMonthLabels": {
+          "name": "showMonthLabels",
+          "description": "Toggle to hide the month labels above the calendar.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showTotalCount": {
+          "name": "showTotalCount",
+          "description": "Toggle to hide the total count below the calendar.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showWeekdayLabels": {
+          "name": "showWeekdayLabels",
+          "description": "Toggle to show weekday labels left to the calendar.\nAlternatively, provide an array of ISO 8601 weekday names to display.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | DayName[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | DayName[] | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style object to pass to the component container.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "theme": {
+          "name": "theme",
+          "description": "Set the calendar colors for the light and dark color schemes. Provide\nthe colors for all activity levels per scheme explicitly or specify two\ncolors (the zero and maximum intensity) to calculate a scale automatically.\nThe number of activity levels is controlled by the `minLevel` and\n`maxLevel` props.\nIf you have negative activity levels, you can also pass three colors,\nrepresenting the negative, zero, and positive levels, to calculate a\ncorresponding scale. For explicit themes the color count must match the\nnumber of activity levels. Colors can be specified in any valid CSS format.\n\nFor undefined color schemes the default theme is used. By default, the\ncurrent system color scheme is applied, but you can enforce a specific\nscheme with the `colorScheme` prop.\n\nExample:\n\n```tsx\n<ActivityCalendar\n  data={data}\n  theme={{\n    light: ['hsl(0, 0%, 92%)', 'firebrick'],\n    dark: ['#333', 'rgb(214, 16, 174)'],\n  }}\n/>\n```",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ThemeInput | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeInput | undefined"
+            }
+          }
+        },
+        "tooltips": {
+          "name": "tooltips",
+          "description": "Tooltips to display when hovering over activity blocks or the color legend\nbelow the calendar.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ activity?: (TooltipConfig & { text: (activity: Activity) => string; }) | undefined; colorLegend?: (TooltipConfig & { text: (level: number) => string; }) | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ activity?: (TooltipConfig & { text: (activity: Activity) => string; }) | undefined; colorLegend?: (TooltipConfig & { text: (level: number) => string; }) | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "weekStart": {
+          "name": "weekStart",
+          "description": "Index of day to be used as the week start. 0 represents Sunday.",
+          "type": {
+            "required": false,
+            "raw": "0 | 1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "0 | 1 | 2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        }
+      }
+    }
+  }
+}

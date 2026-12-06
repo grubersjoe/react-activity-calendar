@@ -48,13 +48,15 @@
     
     <link href="./sb-addons/storybook-core-server-presets-0/common-manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/docs-1/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/storybook-react-docs-1/register-print-hole-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/links-2/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/docs-2/manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/vueless-storybook-dark-mode-3/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/links-3/manager-bundle.js" rel="modulepreload" />
     
-    <link href="./sb-addons/storybook-4/manager-bundle.js" rel="modulepreload" />
+    <link href="./sb-addons/vueless-storybook-dark-mode-4/manager-bundle.js" rel="modulepreload" />
+    
+    <link href="./sb-addons/storybook-5/manager-bundle.js" rel="modulepreload" />
        
 
     <style>
@@ -74,16 +76,15 @@
         
           window['FEATURES'] = {
   "actions": false,
-  "argTypeTargetsV7": true,
   "babelRemoveBugfixes": true,
   "backgrounds": true,
-  "changeDetection": true,
-  "componentsManifest": false,
+  "componentsManifest": true,
+  "experimentalChunkedPreviewRuntime": false,
+  "experimentalLiveServerSnippets": true,
   "controls": true,
-  "disallowImplicitActionsInRenderV8": true,
+  "docgenServer": true,
   "highlight": true,
   "interactions": false,
-  "legacyDecoratorFileOrder": false,
   "measure": true,
   "outline": true,
   "menuOnboardingChecklist": true,
@@ -117,8 +118,6 @@
         
       
         
-      
-        
           window['TAGS_OPTIONS'] = {};
         
       
@@ -145,13 +144,15 @@
       
         import './sb-addons/storybook-core-server-presets-0/common-manager-bundle.js';
       
-        import './sb-addons/docs-1/manager-bundle.js';
+        import './sb-addons/storybook-react-docs-1/register-print-hole-bundle.js';
       
-        import './sb-addons/links-2/manager-bundle.js';
+        import './sb-addons/docs-2/manager-bundle.js';
       
-        import './sb-addons/vueless-storybook-dark-mode-3/manager-bundle.js';
+        import './sb-addons/links-3/manager-bundle.js';
       
-        import './sb-addons/storybook-4/manager-bundle.js';
+        import './sb-addons/vueless-storybook-dark-mode-4/manager-bundle.js';
+      
+        import './sb-addons/storybook-5/manager-bundle.js';
       
 
       import './sb-manager/runtime.js';

@@ -1,0 +1,2182 @@
+{
+  "components": {
+    "react-activity-calendar": {
+      "id": "react-activity-calendar",
+      "name": "ActivityCalendar",
+      "path": "./src/components/ActivityCalendar.stories.tsx",
+      "import": "import { ActivityCalendar, Container, Source } from 'react-activity-calendar';\nimport LinkTo from '@storybook/addon-links/react';\nimport { cloneElement } from 'react';",
+      "stories": {
+        "react-activity-calendar--default": {
+          "id": "react-activity-calendar--default",
+          "name": "Default",
+          "snippet": "const Default = (args) => {\n  const data = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar\n    blockMargin={4}\n    blockRadius={2}\n    blockSize={12}\n    fontSize={14}\n    loading={false}\n    minLevel={0}\n    maxLevel={4}\n    showColorLegend\n    showMonthLabels\n    showTotalCount\n    showWeekdayLabels={false}\n    weekStart={0}\n    data={data}\n  />\n};",
+          "template": [
+            "const Default = (args) => {\n  const data = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n    blockMargin={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n    blockRadius={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n    blockSize={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n    minLevel={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n    maxLevel={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n    showColorLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n    showMonthLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n    showTotalCount",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n    showWeekdayLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n    weekStart={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    data={data}\n  />\n};"
+          ]
+        },
+        "react-activity-calendar--loading": {
+          "id": "react-activity-calendar--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <ActivityCalendar\n    blockMargin={4}\n    blockRadius={2}\n    blockSize={12}\n    fontSize={14}\n    loading\n    minLevel={0}\n    maxLevel={4}\n    showColorLegend\n    showMonthLabels\n    showTotalCount\n    showWeekdayLabels={false}\n    weekStart={0}\n    data={[]}\n  />\n);",
+          "template": [
+            "const Loading = () => (\n  <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n    blockMargin={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n    blockRadius={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n    blockSize={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n    minLevel={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n    maxLevel={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n    showColorLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n    showMonthLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n    showTotalCount",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n    showWeekdayLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n    weekStart={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "data"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "react-activity-calendar--activity-levels": {
+          "id": "react-activity-calendar--activity-levels",
+          "name": "Activity Levels",
+          "snippet": "const ActivityLevels = (args) => {\n  const data = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Activity levels</h1>\n      <p>\n        Use the <code>minLevel</code> and <code>maxLevel</code> props to control the range of\n        activity levels. By default, the range is <code>[0, 4]</code>, resulting in 5 activity\n        levels (0 through 4, inclusive). All activity data must fall within these bounds. The\n        following example uses the range{' '}\n        <code>\n          [{0}, {2}]\n        </code>\n        :\n      </p>\n      <ActivityCalendar\n        blockMargin={4} blockRadius={2} blockSize={12} fontSize={14} loading={false} minLevel={0} maxLevel={2} showColorLegend showMonthLabels showTotalCount showWeekdayLabels={false} weekStart={0}\n        data={data}\n        labels={{\n          legend: { less: String(args.minLevel), more: String(args.maxLevel) },\n        }}\n        style={{ margin: '1.5rem 0' }}\n      />\n      <p>\n        Activity levels support any range, including negative ones like <code>[-6, 3]</code>{' '}\n        below. To calculate a scale automatically pass exactly three colors representing the\n        negative, zero and positive color (see <LinkTo name=\"color-themes\">color themes</LinkTo>\n        ):\n      </p>\n      <ActivityCalendar\n        blockMargin={4} blockRadius={2} blockSize={12} fontSize={14} loading={false} showColorLegend showMonthLabels showTotalCount showWeekdayLabels={false} weekStart={0}\n        data={generateTestData({ minLevel: -6, maxLevel: 3 })}\n        minLevel={-6}\n        maxLevel={3}\n        labels={{\n          legend: { less: '-6', more: '3' },\n        }}\n        theme={{\n          light: ['red', 'hsl(0, 0%, 92%)', '#4ac26b'],\n          dark: ['red', 'hsl(0, 0%, 22%)', '#4ac26b'],\n        }}\n        tooltips={{\n          activity: {\n            text: ({ count, level }) => `Level ${level} (${count} activities)`,\n            withArrow: true,\n          },\n        }}\n        style={{ margin: '1.5rem 0' }}\n      />\n      <Source code={exampleActivityLevels} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};",
+          "template": [
+            "const ActivityLevels = (args) => {\n  const data = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Activity levels</h1>\n      <p>\n        Use the <code>minLevel</code> and <code>maxLevel</code> props to control the range of\n        activity levels. By default, the range is <code>[0, 4]</code>, resulting in 5 activity\n        levels (0 through 4, inclusive). All activity data must fall within these bounds. The\n        following example uses the range{' '}\n        <code>\n          [",
+            {
+              "kind": "text",
+              "arg": "minLevel",
+              "text": "{0}"
+            },
+            ", ",
+            {
+              "kind": "text",
+              "arg": "maxLevel",
+              "text": "{2}"
+            },
+            "]\n        </code>\n        :\n      </p>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": " blockRadius={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": " blockSize={12}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": " fontSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": " minLevel={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": " maxLevel={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": " showColorLegend",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": " showMonthLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": " showTotalCount",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": " showWeekdayLabels={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "labels",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        data={data}\n        labels={{\n          legend: { less: String(args.minLevel), more: String(args.maxLevel) },\n        }}\n        style={{ margin: '1.5rem 0' }}\n      />\n      <p>\n        Activity levels support any range, including negative ones like <code>[-6, 3]</code>{' '}\n        below. To calculate a scale automatically pass exactly three colors representing the\n        negative, zero and positive color (see <LinkTo name=\"color-themes\">color themes</LinkTo>\n        ):\n      </p>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": " blockRadius={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": " blockSize={12}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": " fontSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": " showColorLegend",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": " showMonthLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": " showTotalCount",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": " showWeekdayLabels={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "minLevel",
+                "maxLevel",
+                "labels",
+                "theme",
+                "tooltips",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        data={generateTestData({ minLevel: -6, maxLevel: 3 })}\n        minLevel={-6}\n        maxLevel={3}\n        labels={{\n          legend: { less: '-6', more: '3' },\n        }}\n        theme={{\n          light: ['red', 'hsl(0, 0%, 92%)', '#4ac26b'],\n          dark: ['red', 'hsl(0, 0%, 22%)', '#4ac26b'],\n        }}\n        tooltips={{\n          activity: {\n            text: ({ count, level }) => `Level ${level} (${count} activities)`,\n            withArrow: true,\n          },\n        }}\n        style={{ margin: '1.5rem 0' }}\n      />\n      <Source code={exampleActivityLevels} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--date-ranges": {
+          "id": "react-activity-calendar--date-ranges",
+          "name": "Date Ranges",
+          "snippet": "const DateRanges = (args) => {\n  const dataLong = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n        interval: {\n          start: new Date(2022, 5, 1),\n          end: new Date(2023, 4, 31),\n        },\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  const dataMedium = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n        interval: {\n          start: new Date(2023, 2, 8),\n          end: new Date(2023, 7, 1),\n        },\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  const dataShort = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n        interval: {\n          start: new Date(2023, 5, 14),\n          end: new Date(2023, 6, 17),\n        },\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Stack>\n      <ActivityCalendar\n        blockMargin={4} blockRadius={2} blockSize={12} fontSize={14} loading={false} minLevel={0} maxLevel={4} showColorLegend showMonthLabels showTotalCount showWeekdayLabels={false} weekStart={0}\n        data={dataLong}\n        labels={{\n          totalCount: '{{count}} activities in 2022 & 2023',\n        }}\n      />\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        data={dataMedium}\n      />\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        data={dataShort}\n      />\n    </Stack>\n  )\n};",
+          "template": [
+            "const DateRanges = (args) => {\n  const dataLong = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n        interval: {\n          start: new Date(2022, 5, 1),\n          end: new Date(2023, 4, 31),\n        },\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  const dataMedium = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n        interval: {\n          start: new Date(2023, 2, 8),\n          end: new Date(2023, 7, 1),\n        },\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  const dataShort = useMemo(\n    () =>\n      generateTestData({\n        minLevel: args.minLevel,\n        maxLevel: args.maxLevel,\n        interval: {\n          start: new Date(2023, 5, 14),\n          end: new Date(2023, 6, 17),\n        },\n      }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Stack>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": " blockRadius={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": " blockSize={12}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": " fontSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": " minLevel={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": " maxLevel={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": " showColorLegend",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": " showMonthLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": " showTotalCount",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": " showWeekdayLabels={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "labels",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        data={dataLong}\n        labels={{\n          totalCount: '{{count}} activities in 2022 & 2023',\n        }}\n      />\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={dataMedium}\n      />\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={dataShort}\n      />\n    </Stack>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--color-themes": {
+          "id": "react-activity-calendar--color-themes",
+          "name": "Color Themes",
+          "snippet": "const ColorThemes = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Color themes</h1>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        theme={{\n          light: ['hsl(0, 0%, 92%)', 'rebeccapurple'],\n          dark: ['hsl(0, 0%, 22%)', 'hsl(225,92%,77%)'],\n        }}\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <p>\n        Use the <code>theme</code> prop to configure the calendar colors for the light and dark{' '}\n        <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme\">color scheme</a>.\n        Provide the colors for all activity levels per scheme{' '}\n        <LinkTo name=\"explicit-themes\">explicitly</LinkTo> or specify two colors (the zero and\n        maximum intensity) to calculate a scale automatically. The number of activity levels is\n        controlled by the minLevel and maxLevel props, see{' '}\n        <LinkTo name=\"activity-levels\">activity levels</LinkTo>. If you have negative activity\n        levels, you can also pass three colors, representing the negative, zero, and positive\n        levels, to calculate a corresponding scale. For explicit themes the color count must match\n        the number of activity levels. Colors can be specified in any valid CSS format.\n      </p>\n      <p>\n        For undefined color schemes the default theme is used. By default, the current system\n        color scheme is applied, but you can enforce a specific scheme with the{' '}\n        <a href=\"/?path=/docs/react-activity-calendar--docs\">\n          <code>colorScheme</code>\n        </a>{' '}\n        prop.\n      </p>\n      <Source code={exampleTheme} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};",
+          "template": [
+            "const ColorThemes = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Color themes</h1>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "theme",
+              "text": "\n        theme={{\n          light: ['hsl(0, 0%, 92%)', 'rebeccapurple'],\n          dark: ['hsl(0, 0%, 22%)', 'hsl(225,92%,77%)'],\n        }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "theme"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <p>\n        Use the <code>theme</code> prop to configure the calendar colors for the light and dark{' '}\n        <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme\">color scheme</a>.\n        Provide the colors for all activity levels per scheme{' '}\n        <LinkTo name=\"explicit-themes\">explicitly</LinkTo> or specify two colors (the zero and\n        maximum intensity) to calculate a scale automatically. The number of activity levels is\n        controlled by the minLevel and maxLevel props, see{' '}\n        <LinkTo name=\"activity-levels\">activity levels</LinkTo>. If you have negative activity\n        levels, you can also pass three colors, representing the negative, zero, and positive\n        levels, to calculate a corresponding scale. For explicit themes the color count must match\n        the number of activity levels. Colors can be specified in any valid CSS format.\n      </p>\n      <p>\n        For undefined color schemes the default theme is used. By default, the current system\n        color scheme is applied, but you can enforce a specific scheme with the{' '}\n        <a href=\"/?path=/docs/react-activity-calendar--docs\">\n          <code>colorScheme</code>\n        </a>{' '}\n        prop.\n      </p>\n      <Source code={exampleTheme} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--explicit-theme": {
+          "id": "react-activity-calendar--explicit-theme",
+          "name": "Explicit Theme",
+          "snippet": "const ExplicitTheme = () => {\n  const data = useMemo(() => generateTestData(), [])\n\n  return (\n    <Container>\n      <h1>Explicit theme</h1>\n      <p></p>\n      <p>\n        See the <LinkTo name=\"color-themes\">color themes</LinkTo> page for details how to use the{' '}\n        <code>theme</code> prop.\n      </p>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        theme={{\n          light: ['#f0f0f0', '#c4edde', '#7ac7c4', '#f73859', '#384259'],\n          dark: ['hsl(0, 0%, 22%)', '#4D455D', '#7DB9B6', '#F5E9CF', '#E96479'],\n        }}\n        data={data}\n        style={{ marginBlock: '2rem' }}\n      />\n      <Source code={exampleThemeExplicit} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};",
+          "template": [
+            "const ExplicitTheme = () => {\n  const data = useMemo(() => generateTestData(), [])\n\n  return (\n    <Container>\n      <h1>Explicit theme</h1>\n      <p></p>\n      <p>\n        See the <LinkTo name=\"color-themes\">color themes</LinkTo> page for details how to use the{' '}\n        <code>theme</code> prop.\n      </p>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "theme",
+              "text": "\n        theme={{\n          light: ['#f0f0f0', '#c4edde', '#7ac7c4', '#f73859', '#384259'],\n          dark: ['hsl(0, 0%, 22%)', '#4D455D', '#7DB9B6', '#F5E9CF', '#E96479'],\n        }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "theme"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        style={{ marginBlock: '2rem' }}\n      />\n      <Source code={exampleThemeExplicit} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--customization": {
+          "id": "react-activity-calendar--customization",
+          "name": "Customization",
+          "snippet": "const Customization = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar\n    blockMargin={5}\n    blockRadius={7}\n    blockSize={14}\n    fontSize={16}\n    loading={false}\n    minLevel={0}\n    maxLevel={4}\n    showColorLegend\n    showMonthLabels\n    showTotalCount\n    showWeekdayLabels={false}\n    weekStart={0}\n    theme={{\n      light: ['#f0f0f0', '#c4edde', '#7ac7c4', '#f73859', '#384259'],\n      dark: ['hsl(0, 0%, 22%)', '#4D455D', '#7DB9B6', '#F5E9CF', '#E96479'],\n    }}\n    data={data}\n  />\n};",
+          "template": [
+            "const Customization = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n    blockMargin={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n    blockRadius={7}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n    blockSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={16}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n    minLevel={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n    maxLevel={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n    showColorLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n    showMonthLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n    showTotalCount",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n    showWeekdayLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n    weekStart={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "theme",
+              "text": "\n    theme={{\n      light: ['#f0f0f0', '#c4edde', '#7ac7c4', '#f73859', '#384259'],\n      dark: ['hsl(0, 0%, 22%)', '#4D455D', '#7DB9B6', '#F5E9CF', '#E96479'],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "theme"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    data={data}\n  />\n};"
+          ]
+        },
+        "react-activity-calendar--event-handlers": {
+          "id": "react-activity-calendar--event-handlers",
+          "name": "Event Handlers",
+          "snippet": "const EventHandlers = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Event Handlers</h1>\n      <p>\n        Use the <code>renderBlock</code> prop to attach event handlers to the SVG{' '}\n        <code>rect</code> elements that represent calendar days. Click on any block below to see\n        it in action.\n      </p>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        renderBlock={(block, activity) =>\n          cloneElement(block, {\n            onClick: () => {\n              alert(JSON.stringify(activity))\n            },\n            onMouseEnter: () => {\n              // eslint-disable-next-line no-console\n              console.log('on mouse enter')\n            },\n          })}\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <p>\n        Use the <code>React.cloneElement()</code> function to assign the handlers:\n      </p>\n      <Source code={exampleEventHandlers} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};",
+          "template": [
+            "const EventHandlers = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Event Handlers</h1>\n      <p>\n        Use the <code>renderBlock</code> prop to attach event handlers to the SVG{' '}\n        <code>rect</code> elements that represent calendar days. Click on any block below to see\n        it in action.\n      </p>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "renderBlock",
+              "text": "\n        renderBlock={(block, activity) =>\n          cloneElement(block, {\n            onClick: () => {\n              alert(JSON.stringify(activity))\n            },\n            onMouseEnter: () => {\n              // eslint-disable-next-line no-console\n              console.log('on mouse enter')\n            },\n          })}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "renderBlock"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <p>\n        Use the <code>React.cloneElement()</code> function to assign the handlers:\n      </p>\n      <Source code={exampleEventHandlers} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--tooltips": {
+          "id": "react-activity-calendar--tooltips",
+          "name": "Tooltips",
+          "snippet": "const Tooltips = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Tooltips</h1>\n      <p>\n        Use the <code>tooltips</code> prop to show tooltips when hovering the calendar days or the\n        color legend. Each tooltip's content is generated by a callback function, which receives\n        either the activity data or level value of the hovered element.\n      </p>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        tooltips={{\n          activity: {\n            text: ({ count, date }) =>\n              `${count} activities on ${new Date(date).toLocaleDateString('en-US')}`,\n          },\n          colorLegend: {\n            text: level => `Activity level ${level}`,\n          },\n        }}\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <p>\n        Tooltips no longer depend on external libraries and are now integrated directly into this\n        package. Thanks to code-splitting, tooltips only affect your bundle size when you use\n        them. Tooltips are implemented using the{' '}\n        <a href=\"https://floating-ui.com/\">Floating UI</a> library as a “headless” component,\n        meaning they come <b>without predefined styles</b>. This gives you full control over the\n        appearance:\n      </p>\n      <ul>\n        <li>\n          Import the default styles provided by this package, <b>or</b>\n        </li>\n        <li>Add your own custom CSS.</li>\n      </ul>\n      <Source code=\"import 'react-activity-calendar/tooltips.css';\" isDarkMode={useDarkMode()} />\n      <Source\n        code={`/* Adapt to your needs */\\n${exampleTooltipsCSS}`}\n        isDarkMode={useDarkMode()}\n      />\n\n      <h2>Tooltip configuration</h2>\n      <p>You can configure the tooltips with the following optional settings:</p>\n      <ul>\n        <li>\n          <a href=\"https://floating-ui.com/docs/useFloating#placement\">placement</a> of the\n          tooltip\n        </li>\n        <li>\n          <a href=\"https://floating-ui.com/docs/offset#options\">offset</a> to the element in\n          pixels (4 by default)\n        </li>\n        <li>\n          the cursor “<a href=\"https://floating-ui.com/docs/useHover#restms\">rest time</a>” in\n          milliseconds before opening a tooltip (150ms by default)\n        </li>\n        <li>\n          <a href=\"https://floating-ui.com/docs/useTransition#usetransitionstyles-props\">\n            transition styles\n          </a>{' '}\n          to fine-tune CSS animations\n        </li>\n        <li>whether to draw an arrow (false by default)</li>\n      </ul>\n      <Source code={exampleTooltipsConfig} isDarkMode={useDarkMode()} />\n      <ActivityCalendar\n        blockMargin={4} blockRadius={2} blockSize={12} fontSize={14} loading={false} minLevel={0} maxLevel={4} showColorLegend showMonthLabels showTotalCount showWeekdayLabels={false} weekStart={0}\n        data={data}\n        tooltips={{\n          activity: {\n            text: ({ level, date }) =>\n              `${level} activities on ${new Date(date).toLocaleDateString('en-US')}`,\n            placement: 'right',\n            offset: 8,\n            transitionStyles: {\n              duration: 100,\n              common: { fontFamily: 'monospace' },\n            },\n            hoverRestMs: 300,\n            withArrow: true,\n          },\n        }}\n        style={{ margin: '2rem 0' }}\n      />\n    </Container>\n  )\n};",
+          "template": [
+            "const Tooltips = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Tooltips</h1>\n      <p>\n        Use the <code>tooltips</code> prop to show tooltips when hovering the calendar days or the\n        color legend. Each tooltip's content is generated by a callback function, which receives\n        either the activity data or level value of the hovered element.\n      </p>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "tooltips",
+              "text": "\n        tooltips={{\n          activity: {\n            text: ({ count, date }) =>\n              `${count} activities on ${new Date(date).toLocaleDateString('en-US')}`,\n          },\n          colorLegend: {\n            text: level => `Activity level ${level}`,\n          },\n        }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "tooltips"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <p>\n        Tooltips no longer depend on external libraries and are now integrated directly into this\n        package. Thanks to code-splitting, tooltips only affect your bundle size when you use\n        them. Tooltips are implemented using the{' '}\n        <a href=\"https://floating-ui.com/\">Floating UI</a> library as a “headless” component,\n        meaning they come <b>without predefined styles</b>. This gives you full control over the\n        appearance:\n      </p>\n      <ul>\n        <li>\n          Import the default styles provided by this package, <b>or</b>\n        </li>\n        <li>Add your own custom CSS.</li>\n      </ul>\n      <Source code=\"import 'react-activity-calendar/tooltips.css';\" isDarkMode={useDarkMode()} />\n      <Source\n        code={`/* Adapt to your needs */\\n${exampleTooltipsCSS}`}\n        isDarkMode={useDarkMode()}\n      />\n\n      <h2>Tooltip configuration</h2>\n      <p>You can configure the tooltips with the following optional settings:</p>\n      <ul>\n        <li>\n          <a href=\"https://floating-ui.com/docs/useFloating#placement\">placement</a> of the\n          tooltip\n        </li>\n        <li>\n          <a href=\"https://floating-ui.com/docs/offset#options\">offset</a> to the element in\n          pixels (4 by default)\n        </li>\n        <li>\n          the cursor “<a href=\"https://floating-ui.com/docs/useHover#restms\">rest time</a>” in\n          milliseconds before opening a tooltip (150ms by default)\n        </li>\n        <li>\n          <a href=\"https://floating-ui.com/docs/useTransition#usetransitionstyles-props\">\n            transition styles\n          </a>{' '}\n          to fine-tune CSS animations\n        </li>\n        <li>whether to draw an arrow (false by default)</li>\n      </ul>\n      <Source code={exampleTooltipsConfig} isDarkMode={useDarkMode()} />\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": " blockRadius={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": " blockSize={12}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": " fontSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": " minLevel={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": " maxLevel={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": " showColorLegend",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": " showMonthLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": " showTotalCount",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": " showWeekdayLabels={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "tooltips",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        data={data}\n        tooltips={{\n          activity: {\n            text: ({ level, date }) =>\n              `${level} activities on ${new Date(date).toLocaleDateString('en-US')}`,\n            placement: 'right',\n            offset: 8,\n            transitionStyles: {\n              duration: 100,\n              common: { fontFamily: 'monospace' },\n            },\n            hoverRestMs: 300,\n            withArrow: true,\n          },\n        }}\n        style={{ margin: '2rem 0' }}\n      />\n    </Container>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--without-labels": {
+          "id": "react-activity-calendar--without-labels",
+          "name": "Without Labels",
+          "snippet": "const WithoutLabels = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar\n    blockMargin={4}\n    blockRadius={2}\n    blockSize={12}\n    fontSize={14}\n    loading={false}\n    minLevel={0}\n    maxLevel={4}\n    showColorLegend={false}\n    showMonthLabels={false}\n    showTotalCount={false}\n    showWeekdayLabels={false}\n    weekStart={0}\n    data={data}\n  />\n};",
+          "template": [
+            "const WithoutLabels = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n    blockMargin={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n    blockRadius={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n    blockSize={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n    minLevel={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n    maxLevel={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n    showColorLegend={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n    showMonthLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n    showTotalCount={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n    showWeekdayLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n    weekStart={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    data={data}\n  />\n};"
+          ]
+        },
+        "react-activity-calendar--weekday-labels": {
+          "id": "react-activity-calendar--weekday-labels",
+          "name": "Weekday Labels",
+          "snippet": "const WeekdayLabels = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return (\n    <>\n      <h1>Weekday labels</h1>\n      <h2 style={{ fontSize: 'inherit', fontWeight: 600 }}>\n        Show label for every second weekday (default)\n      </h2>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels\n        weekStart={0}\n        data={data}\n        style={{ marginBlock: '1rem' }}\n      />\n      <Source\n        code={`<ActivityCalendar data={data} showWeekdayLabels />`}\n        isDarkMode={useDarkMode()}\n        style={{ marginBottom: '2rem' }}\n      />\n\n      <h2 style={{ fontSize: 'inherit', fontWeight: 600 }}>\n        Show labels for Monday and Friday only\n      </h2>\n      <ActivityCalendar\n        blockMargin={4} blockRadius={2} blockSize={12} fontSize={14} loading={false} minLevel={0} maxLevel={4} showColorLegend showMonthLabels showTotalCount weekStart={0}\n        data={data}\n        showWeekdayLabels={['mon', 'fri']}\n        style={{ marginBlock: '1rem' }}\n      />\n      <Source\n        code={`<ActivityCalendar data={data} showWeekdayLabels={['mon', 'fri']} />`}\n        isDarkMode={useDarkMode()}\n        style={{ marginBottom: '2rem' }}\n      />\n\n      <h2 style={{ fontSize: 'inherit', fontWeight: 600 }}>Show labels for all weekdays</h2>\n      <ActivityCalendar\n        blockMargin={4} blockRadius={2} blockSize={12} fontSize={14} loading={false} minLevel={0} maxLevel={4} showColorLegend showMonthLabels showTotalCount weekStart={0}\n        data={data}\n        showWeekdayLabels={['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']}\n        style={{ marginBlock: '1rem' }}\n      />\n      <Source\n        code={exampleWeekdaysAll}\n        isDarkMode={useDarkMode()}\n        style={{ marginBottom: '2rem' }}\n      />\n    </>\n  )\n};",
+          "template": [
+            "const WeekdayLabels = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return (\n    <>\n      <h1>Weekday labels</h1>\n      <h2 style={{ fontSize: 'inherit', fontWeight: 600 }}>\n        Show label for every second weekday (default)\n      </h2>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        style={{ marginBlock: '1rem' }}\n      />\n      <Source\n        code={`<ActivityCalendar data={data} showWeekdayLabels />`}\n        isDarkMode={useDarkMode()}\n        style={{ marginBottom: '2rem' }}\n      />\n\n      <h2 style={{ fontSize: 'inherit', fontWeight: 600 }}>\n        Show labels for Monday and Friday only\n      </h2>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": " blockRadius={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": " blockSize={12}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": " fontSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": " minLevel={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": " maxLevel={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": " showColorLegend",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": " showMonthLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": " showTotalCount",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showWeekdayLabels",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "weekStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        data={data}\n        showWeekdayLabels={['mon', 'fri']}\n        style={{ marginBlock: '1rem' }}\n      />\n      <Source\n        code={`<ActivityCalendar data={data} showWeekdayLabels={['mon', 'fri']} />`}\n        isDarkMode={useDarkMode()}\n        style={{ marginBottom: '2rem' }}\n      />\n\n      <h2 style={{ fontSize: 'inherit', fontWeight: 600 }}>Show labels for all weekdays</h2>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": " blockRadius={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": " blockSize={12}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": " fontSize={14}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": " minLevel={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": " maxLevel={4}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": " showColorLegend",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": " showMonthLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": " showTotalCount",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={0}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showWeekdayLabels",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "weekStart"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        data={data}\n        showWeekdayLabels={['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']}\n        style={{ marginBlock: '1rem' }}\n      />\n      <Source\n        code={exampleWeekdaysAll}\n        isDarkMode={useDarkMode()}\n        style={{ marginBottom: '2rem' }}\n      />\n    </>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--localized-labels": {
+          "id": "react-activity-calendar--localized-labels",
+          "name": "Localized Labels",
+          "snippet": "const LocalizedLabels = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Localization</h1>\n      <p>Example in German:</p>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels\n        weekStart={0}\n        labels={{\n          months: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'],\n          weekdays: ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'],\n          totalCount: '{{count}} Aktivitäten in {{year}}',\n          legend: {\n            less: 'Weniger',\n            more: 'Mehr',\n          },\n        }}\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <Source code={exampleLabelsShape} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};",
+          "template": [
+            "const LocalizedLabels = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <Container>\n      <h1>Localization</h1>\n      <p>Example in German:</p>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "labels",
+              "text": "\n        labels={{\n          months: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'],\n          weekdays: ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'],\n          totalCount: '{{count}} Aktivitäten in {{year}}',\n          legend: {\n            less: 'Weniger',\n            more: 'Mehr',\n          },\n        }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "style",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart",
+                "labels"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        style={{ margin: '2rem 0' }}\n      />\n      <Source code={exampleLabelsShape} isDarkMode={useDarkMode()} />\n    </Container>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--monday-as-week-start": {
+          "id": "react-activity-calendar--monday-as-week-start",
+          "name": "Monday As Week Start",
+          "snippet": "const MondayAsWeekStart = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar\n    blockMargin={4}\n    blockRadius={2}\n    blockSize={12}\n    fontSize={14}\n    loading={false}\n    minLevel={0}\n    maxLevel={4}\n    showColorLegend\n    showMonthLabels\n    showTotalCount\n    showWeekdayLabels={false}\n    weekStart={1}\n    data={data}\n  />\n};",
+          "template": [
+            "const MondayAsWeekStart = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  return <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n    blockMargin={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n    blockRadius={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n    blockSize={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n    fontSize={14}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n    minLevel={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n    maxLevel={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n    showColorLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n    showMonthLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n    showTotalCount",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n    showWeekdayLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n    weekStart={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    data={data}\n  />\n};"
+          ]
+        },
+        "react-activity-calendar--narrow-screens": {
+          "id": "react-activity-calendar--narrow-screens",
+          "name": "Narrow Screens",
+          "snippet": "const NarrowScreens = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <div style={{ width: 480, maxWidth: '100%', border: 'dashed 1px #929292' }}>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        data={data}\n      />\n    </div>\n  )\n};",
+          "template": [
+            "const NarrowScreens = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n\n  return (\n    <div style={{ width: 480, maxWidth: '100%', border: 'dashed 1px #929292' }}>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n      />\n    </div>\n  )\n};"
+          ]
+        },
+        "react-activity-calendar--container-ref": {
+          "id": "react-activity-calendar--container-ref",
+          "name": "Container Ref",
+          "snippet": "const ContainerRef = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  const calendarRef = useRef<HTMLElement>(null)\n\n  useEffect(() => {\n    // eslint-disable-next-line no-console\n    console.log('calendar ref', calendarRef)\n  }, [calendarRef])\n\n  return (\n    <>\n      <ActivityCalendar\n        blockMargin={4}\n        blockRadius={2}\n        blockSize={12}\n        fontSize={14}\n        loading={false}\n        minLevel={0}\n        maxLevel={4}\n        showColorLegend\n        showMonthLabels\n        showTotalCount\n        showWeekdayLabels={false}\n        weekStart={0}\n        data={data}\n        ref={calendarRef}\n      />\n      <br />\n      <p>Check the JavaScript console to see the ref logged.</p>\n    </>\n  )\n};",
+          "template": [
+            "const ContainerRef = (args) => {\n  const data = useMemo(\n    () => generateTestData({ minLevel: args.minLevel, maxLevel: args.maxLevel }),\n    [args.minLevel, args.maxLevel],\n  )\n  const calendarRef = useRef<HTMLElement>(null)\n\n  useEffect(() => {\n    // eslint-disable-next-line no-console\n    console.log('calendar ref', calendarRef)\n  }, [calendarRef])\n\n  return (\n    <>\n      <ActivityCalendar",
+            {
+              "kind": "attr",
+              "arg": "blockMargin",
+              "text": "\n        blockMargin={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockRadius",
+              "text": "\n        blockRadius={2}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "blockSize",
+              "text": "\n        blockSize={12}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "fontSize",
+              "text": "\n        fontSize={14}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n        loading={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "minLevel",
+              "text": "\n        minLevel={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLevel",
+              "text": "\n        maxLevel={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showColorLegend",
+              "text": "\n        showColorLegend",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showMonthLabels",
+              "text": "\n        showMonthLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalCount",
+              "text": "\n        showTotalCount",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showWeekdayLabels",
+              "text": "\n        showWeekdayLabels={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "ref",
+                "blockMargin",
+                "blockRadius",
+                "blockSize",
+                "fontSize",
+                "loading",
+                "minLevel",
+                "maxLevel",
+                "showColorLegend",
+                "showMonthLabels",
+                "showTotalCount",
+                "showWeekdayLabels",
+                "weekStart"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        data={data}\n        ref={calendarRef}\n      />\n      <br />\n      <p>Check the JavaScript console to see the ref logged.</p>\n    </>\n  )\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

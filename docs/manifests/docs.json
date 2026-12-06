@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "docs": {
+    "react-activity-calendar-upgrading-to-v3--docs": {
+      "id": "react-activity-calendar-upgrading-to-v3--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/react-activity-calendar-upgrading-to-v3--docs.json#/components/react-activity-calendar-upgrading-to-v3--docs/docs/react-activity-calendar-upgrading-to-v3--docs"
+      },
+      "title": "React Activity Calendar/Upgrading to v3",
+      "summary": "// noinspection ES6UnusedImports # Upgrading to v3 Version 3 of React Activity Calendar in..."
+    }
+  }
+}
