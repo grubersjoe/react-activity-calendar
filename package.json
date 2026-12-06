@@ -1,6 +1,6 @@
 {
   "name": "react-activity-calendar",
-  "version": "3.2.3",
+  "version": "3.2.4",
   "description": "React component to display activity data in a calendar",
   "author": "Jonathan Gruber <gruberjonathan@gmail.com>",
   "license": "MIT",
@@ -33,7 +33,6 @@
     "prebuild": "rm -rf build/*",
     "prepare": "husky",
     "prepublishOnly": "pnpm check && pnpm build",
-    "publish": "pnpm publish --access public",
     "start": "rollup -c -w",
     "test": "pnpm test:unit && pnpm test:visual",
     "test:unit": "vitest run",

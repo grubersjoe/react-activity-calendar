@@ -1,0 +1,42 @@
+name: Release
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: # manually
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # required for trusted publishing
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install tools (mise)
+        uses: jdx/mise-action@v5
+        with:
+          cache: false
+
+      - name: Check if version is already published
+        id: version
+        run: |
+          version=$(node -p "require('./package.json').version")
+          published=$(npm view "react-activity-calendar@$version" version --silent 2>/dev/null || true)
+          if [ "$published" = "$version" ]; then
+            echo "react-activity-calendar@$version is already published, skipping release."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Publishing react-activity-calendar@$version."
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish to npm
+        if: steps.version.outputs.publish == 'true'
+        run: npm publish
