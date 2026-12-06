@@ -16,15 +16,8 @@ jobs:
       options: --user 1001
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.0.0
-        with:
-          node-version: lts/*
-
-      - uses: pnpm/action-setup@v6.1.0
-        name: Install pnpm
-        with:
-          version: 12
-          run_install: false
+      - name: Install tools (mise)
+        uses: jdx/mise-action@v5
 
       - name: Install dependencies
         run: pnpm install -r --ignore-scripts
