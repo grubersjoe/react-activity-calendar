@@ -37,6 +37,6 @@ jobs:
             echo "publish=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Publish to npm
+      - name: Stage release on npm
         if: steps.version.outputs.publish == 'true'
-        run: npm publish
+        run: npm stage publish
