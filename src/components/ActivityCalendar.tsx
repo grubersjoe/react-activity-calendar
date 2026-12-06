@@ -41,7 +41,7 @@ import type {
   Labels,
   ThemeInput,
 } from '../types'
-import { type TooltipConfig } from './Tooltip'
+import type { TooltipConfig } from './Tooltip'
 
 const Tooltip = lazy(() => import('./Tooltip').then(module => ({ default: module.Tooltip })))
 

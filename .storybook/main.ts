@@ -8,9 +8,6 @@ const config: StorybookConfig = {
     actions: false,
     interactions: false,
   },
-  typescript: {
-    reactDocgen: 'react-docgen',
-  },
 }
 
 export default config

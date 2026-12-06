@@ -202,10 +202,7 @@ export const ActivityLevels: Story = {
         <p>
           Activity levels support any range, including negative ones like <code>[-6, 3]</code>{' '}
           below. To calculate a scale automatically pass exactly three colors representing the
-          negative, zero and positive color (see{' '}
-          <LinkTo kind="react-activity-calendar" name="color-themes">
-            color themes
-          </LinkTo>
+          negative, zero and positive color (see <LinkTo name="color-themes">color themes</LinkTo>
           ):
         </p>
         <ActivityCalendar
@@ -335,18 +332,13 @@ export const ColorThemes: Story = {
           Use the <code>theme</code> prop to configure the calendar colors for the light and dark{' '}
           <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/color-scheme">color scheme</a>.
           Provide the colors for all activity levels per scheme{' '}
-          <LinkTo kind="react-activity-calendar" name="explicit-themes">
-            explicitly
-          </LinkTo>{' '}
-          or specify two colors (the zero and maximum intensity) to calculate a scale automatically.
-          The number of activity levels is controlled by the minLevel and maxLevel props, see{' '}
-          <LinkTo kind="react-activity-calendar" name="activity-levels">
-            activity levels
-          </LinkTo>
-          . If you have negative activity levels, you can also pass three colors, representing the
-          negative, zero, and positive levels, to calculate a corresponding scale. For explicit
-          themes the color count must match the number of activity levels. Colors can be specified
-          in any valid CSS format.
+          <LinkTo name="explicit-themes">explicitly</LinkTo> or specify two colors (the zero and
+          maximum intensity) to calculate a scale automatically. The number of activity levels is
+          controlled by the minLevel and maxLevel props, see{' '}
+          <LinkTo name="activity-levels">activity levels</LinkTo>. If you have negative activity
+          levels, you can also pass three colors, representing the negative, zero, and positive
+          levels, to calculate a corresponding scale. For explicit themes the color count must match
+          the number of activity levels. Colors can be specified in any valid CSS format.
         </p>
         <p>
           For undefined color schemes the default theme is used. By default, the current system
@@ -384,11 +376,8 @@ export const ExplicitTheme: Story = {
         <h1>Explicit theme</h1>
         <p></p>
         <p>
-          See the{' '}
-          <LinkTo kind="react-activity-calendar" name="color-themes">
-            color themes
-          </LinkTo>{' '}
-          page for details how to use the <code>theme</code> prop.
+          See the <LinkTo name="color-themes">color themes</LinkTo> page for details how to use the{' '}
+          <code>theme</code> prop.
         </p>
         <ActivityCalendar {...args} data={data} style={{ marginBlock: '2rem' }} />
         <Source code={exampleThemeExplicit} isDarkMode={useDarkMode()} />
