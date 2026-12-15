@@ -374,9 +374,7 @@
               "name": "CSSProperties"
             },
             "description": "Style object to pass to the component container.",
-            "defaultValue": {
-              "value": "{}"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "Props",
               "fileName": "src/components/ActivityCalendar.tsx"
@@ -414,9 +412,7 @@
               "name": "{ activity?: (TooltipConfig & { text: (activity: Activity) => string; }) | undefined; colorLegend?: (TooltipConfig & { text: (level: number) => string; }) | undefined; }"
             },
             "description": "Tooltips to display when hovering over activity blocks or the color legend\nbelow the calendar.",
-            "defaultValue": {
-              "value": "{}"
-            },
+            "defaultValue": null,
             "parent": {
               "name": "Props",
               "fileName": "src/components/ActivityCalendar.tsx"
@@ -793,9 +789,6 @@
           "table": {
             "type": {
               "summary": "CSSProperties"
-            },
-            "defaultValue": {
-              "summary": "{  }"
             }
           }
         },
@@ -824,9 +817,6 @@
           "table": {
             "type": {
               "summary": "{ activity?: (TooltipConfig & { text: (activity: Activity) => string; }) | undefined; colorLegend?: (TooltipConfig & { text: (level: number) => string; }) | undefined; }"
-            },
-            "defaultValue": {
-              "summary": "{  }"
             }
           }
         },

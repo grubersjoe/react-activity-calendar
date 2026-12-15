@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{A as t,d as n,k as r,o as i,s as a,u as o,w as s}from"./iframe-iP7KJCd4.js";import{i as c,n as l,r as u,t as d}from"./Source-CZ7SMmL0.js";function f(e){let r={a:`a`,code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,strong:`strong`,ul:`ul`,...n(),...e.components};return(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)(i,{title:`React Activity Calendar/Upgrading to v3`}),`
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{A as t,d as n,k as r,o as i,s as a,u as o,w as s}from"./iframe-CdfZJB0q.js";import{i as c,n as l,r as u,t as d}from"./Source-BbbPfpMb.js";function f(e){let r={a:`a`,code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,strong:`strong`,ul:`ul`,...n(),...e.components};return(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)(i,{title:`React Activity Calendar/Upgrading to v3`}),`
 `,(0,m.jsx)(r.h1,{id:`upgrading-to-v3`,children:`Upgrading to v3`}),`
 `,(0,m.jsx)(r.p,{children:`Version 3 of React Activity Calendar introduces several breaking changes and a introduces a new
 approach to tooltips. Follow the guide below to upgrade your project from v2 to v3.`}),`

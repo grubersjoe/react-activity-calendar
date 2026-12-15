@@ -798,7 +798,7 @@ showWeekdayLabels?: boolean | DayName[] | undefined = false
 /**
  * Style object to pass to the component container.
  */
-style?: CSSProperties = {}
+style?: CSSProperties
 
 /**
  * Set the calendar colors for the light and dark color schemes. Provide
@@ -833,7 +833,7 @@ theme?: ThemeInput | undefined
  * Tooltips to display when hovering over activity blocks or the color legend
  * below the calendar.
  */
-tooltips?: { activity?: (TooltipConfig &amp; { text: (activity: Activity) =&gt; string; }) | undefined; colorLegend?: (TooltipConfig &amp; { text: (level: number) =&gt; string; }) | undefined; } = {}
+tooltips?: { activity?: (TooltipConfig &amp; { text: (activity: Activity) =&gt; string; }) | undefined; colorLegend?: (TooltipConfig &amp; { text: (level: number) =&gt; string; }) | undefined; }
 
 /**
  * Index of day to be used as the week start. 0 represents Sunday.
@@ -1257,7 +1257,7 @@ import { cloneElement } from 'react';</code></pre>
               alert(JSON.stringify(activity))
             },
             onMouseEnter: () =&gt; {
-              // eslint-disable-next-line no-console
+              // oxlint-disable-next-line no-console
               console.log(&#39;on mouse enter&#39;)
             },
           })}
@@ -1617,9 +1617,9 @@ import { cloneElement } from 'react';</code></pre>
   const calendarRef = useRef&lt;HTMLElement&gt;(null)
 
   useEffect(() =&gt; {
-    // eslint-disable-next-line no-console
-    console.log(&#39;calendar ref&#39;, calendarRef)
-  }, [calendarRef])
+    // oxlint-disable-next-line no-console
+    console.log(&#39;calendar ref&#39;, calendarRef.current)
+  }, [])
 
   return (
     &lt;&gt;
