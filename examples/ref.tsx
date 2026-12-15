@@ -1,9 +1,9 @@
-import { useRef } from 'react'
+import { useEffect, useRef } from 'react'
 
 const calendarRef = useRef<HTMLElement>(null)
 
-if (calendar.current) {
+useEffect(() => {
   console.log(calendarRef.current)
-}
+}, [])
 
 <ActivityCalendar data={data} ref={calendarRef} />

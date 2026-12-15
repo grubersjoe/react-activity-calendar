@@ -746,8 +746,8 @@ export const ContainerRef: Story = {
 
     useEffect(() => {
       // oxlint-disable-next-line no-console
-      console.log('calendar ref', calendarRef)
-    }, [calendarRef])
+      console.log('calendar ref', calendarRef.current)
+    }, [])
 
     return (
       <>
