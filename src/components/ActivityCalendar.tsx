@@ -5,14 +5,13 @@ import {
   Fragment,
   lazy,
   Suspense,
-  useEffect,
-  useState,
   type CSSProperties,
   type ForwardedRef,
   type ReactElement,
 } from 'react'
 import { getYear, parseISO } from 'date-fns'
 import { useColorScheme } from '../hooks/useColorScheme'
+import { useIsClient } from '../hooks/useIsClient'
 import { useLoadingAnimation } from '../hooks/useLoadingAnimation'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import {
@@ -228,10 +227,7 @@ export const ActivityCalendar = forwardRef<HTMLElement, Props>(
     },
     ref,
   ) => {
-    const [isClient, setIsClient] = useState(false)
-    useEffect(() => {
-      setIsClient(true)
-    }, [])
+    const isClient = useIsClient()
 
     const levels = { minLevel, maxLevel }
     validateLevels(levels)
