@@ -8,6 +8,7 @@ export default defineConfig({
   ignorePatterns: ['build', 'coverage', 'docs', 'examples', 'rollup.config.mjs'],
   options: {
     typeAware: true,
+    reportUnusedDisableDirectives: 'error',
   },
   categories: {
     correctness: 'error',
