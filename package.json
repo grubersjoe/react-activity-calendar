@@ -1,6 +1,6 @@
 {
   "name": "react-activity-calendar",
-  "version": "3.2.5",
+  "version": "3.2.6",
   "description": "React component to display activity data in a calendar",
   "author": "Jonathan Gruber <gruberjonathan@gmail.com>",
   "license": "MIT",
@@ -59,6 +59,7 @@
     "@storybook/react-vite": "^11.0.5",
     "@tsconfig/bases": "^1.0.31",
     "@types/react": "^19.3.3",
+    "@typescript/native": "npm:typescript@^7",
     "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "^5.1.2",
     "@vueless/storybook-dark-mode": "^10.0.7",
@@ -78,7 +79,7 @@
     "rollup-plugin-visualizer": "^7.3.0",
     "sass-embedded": "^1.109.0",
     "storybook": "^11.0.5",
-    "typescript": "^7.0.2",
+    "typescript": "npm:@typescript/typescript6@^6",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },

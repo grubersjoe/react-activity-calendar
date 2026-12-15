@@ -5,6 +5,7 @@ import {
   Fragment,
   lazy,
   Suspense,
+  useId,
   type CSSProperties,
   type ForwardedRef,
   type ReactElement,
@@ -12,7 +13,6 @@ import {
 import { getYear, parseISO } from 'date-fns'
 import { useColorScheme } from '../hooks/useColorScheme'
 import { useIsClient } from '../hooks/useIsClient'
-import { useLoadingAnimation } from '../hooks/useLoadingAnimation'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import {
   generateEmptyData,
@@ -40,6 +40,7 @@ import type {
   Labels,
   ThemeInput,
 } from '../types'
+import { LoadingAnimation } from './LoadingAnimation'
 import type { TooltipConfig } from './Tooltip'
 
 const Tooltip = lazy(() => import('./Tooltip').then(module => ({ default: module.Tooltip })))
@@ -237,19 +238,10 @@ export const ActivityCalendar = forwardRef<HTMLElement, Props>(
     const colorScheme = colorSchemeProp ?? systemColorScheme
     const colorScale = theme[colorScheme]
     const emptyLevel = getEmptyLevel(levels)
-    const { loaded: animationLoaded, animationName } = useLoadingAnimation(
-      colorScale[emptyLevel - minLevel] as string,
-      colorScheme,
-    )
+    const animationName = `react-activity-calendar--loading-${useId()}`
     const useAnimation = !usePrefersReducedMotion()
 
     if (loading) {
-      // Only show the loading state once the CSS animation has been injected
-      // to avoid a flash of white with dark backgrounds.
-      if (useAnimation && !animationLoaded) {
-        return null
-      }
-
       activities = generateEmptyData(emptyLevel)
     }
 
@@ -491,6 +483,13 @@ export const ActivityCalendar = forwardRef<HTMLElement, Props>(
         className={`react-activity-calendar ${className ?? ''}`.trim()}
         style={{ ...styleProp, ...styles.container(fontSize) }}
       >
+        {loading && useAnimation && (
+          <LoadingAnimation
+            name={animationName}
+            zeroColor={colorScale[emptyLevel - minLevel] as string}
+            colorScheme={colorScheme}
+          />
+        )}
         <div className={getClassName('scroll-container')} style={styles.scrollContainer(fontSize)}>
           <svg
             width={width}
