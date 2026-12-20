@@ -14,7 +14,8 @@ jobs:
       playwright: ${{ steps.version.outputs.playwright }}
     steps:
       - uses: actions/checkout@v7.0.1
-      - id: version
+      - name: Read Playwright version
+        id: version
         run: |
           version=$(node -p "require('./package.json').devDependencies['@playwright/test']")
           echo "playwright=$version" >> "$GITHUB_OUTPUT"
