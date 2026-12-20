@@ -11,6 +11,8 @@ updates:
       dependencies:
         patterns:
           - '*'
+        exclude-patterns:
+          - '@playwright/test' # not grouped, gets its own MR
         update-types:
           - 'minor'
           - 'patch'
@@ -20,16 +22,6 @@ updates:
     assignees:
       - 'grubersjoe'
   - package-ecosystem: 'github-actions'
-    directory: '/'
-    schedule:
-      interval: 'weekly'
-    groups:
-      dependencies:
-        patterns:
-          - '*'
-    assignees:
-      - 'grubersjoe'
-  - package-ecosystem: 'docker-compose'
     directory: '/'
     schedule:
       interval: 'weekly'

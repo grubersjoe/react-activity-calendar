@@ -8,11 +8,22 @@ on:
       - main
   workflow_dispatch: # manually
 jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      playwright: ${{ steps.version.outputs.playwright }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - id: version
+        run: |
+          version=$(node -p "require('./package.json').devDependencies['@playwright/test']")
+          echo "playwright=$version" >> "$GITHUB_OUTPUT"
   test:
+    needs: version
     timeout-minutes: 60
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/playwright:v1.66.1-noble
+      image: mcr.microsoft.com/playwright:v${{ needs.version.outputs.playwright }}-noble
       options: --user 1001
     steps:
       - uses: actions/checkout@v7.0.1

@@ -19,7 +19,7 @@ importers:
         specifier: ^4.7.1
         version: 4.7.1(prettier@3.10.3)(supports-color@8.1.1)
       '@playwright/test':
-        specifier: ^1.66.1
+        specifier: 1.66.1
         version: 1.66.1
       '@storybook/addon-docs':
         specifier: ^11.0.7
