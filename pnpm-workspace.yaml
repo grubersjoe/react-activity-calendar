@@ -1,4 +1,3 @@
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
-minimumReleaseAge: 4320 # 3 days
