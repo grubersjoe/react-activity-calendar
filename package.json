@@ -22,18 +22,15 @@
     "tsconfig.json"
   ],
   "scripts": {
-    "build": "rollup -c",
+    "build": "tsdown",
     "build:storybook": "storybook build -o docs/ && touch docs/.nojekyll",
     "bundlesize": "pnpm install && EXTERNAL_DEPS=false pnpm build && open bundle.html",
     "check": "pnpm install --frozen-lockfile --ignore-scripts && pnpm exec prettier -c . && pnpm exec tsc && pnpm lint && pnpm test:unit",
     "dev": "storybook dev -p 9000",
     "format": "prettier --write .",
     "lint": "oxlint",
-    "postbuild": "dts-bundle-generator src/index.tsx -o build/index.d.ts  --export-referenced-types --no-check --no-banner --external-imports react date-fns @floating-ui/react",
-    "prebuild": "rm -rf build/*",
     "prepare": "husky",
     "prepublishOnly": "pnpm check && pnpm build",
-    "start": "rollup -c -w",
     "test": "pnpm test:unit && pnpm test:visual",
     "test:unit": "vitest run",
     "test:visual": "docker compose run --build --rm -p 9001:9001 playwright bash -c 'pnpm i --ignore-scripts && pnpm exec playwright test'",
@@ -44,16 +41,8 @@
     "date-fns": "^4.2.1"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.9",
-    "@babel/preset-env": "^8.1.5",
-    "@babel/preset-react": "^8.1.5",
-    "@babel/preset-typescript": "^8.1.8",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
     "@playwright/test": "^1.66.1",
-    "@rollup/plugin-babel": "^7.2.1",
-    "@rollup/plugin-commonjs": "^29.1.2",
-    "@rollup/plugin-node-resolve": "^16.1.0",
-    "@rollup/plugin-replace": "^6.1.0",
     "@storybook/addon-docs": "^11.0.7",
     "@storybook/addon-links": "^11.0.7",
     "@storybook/react-vite": "^11.0.7",
@@ -63,7 +52,6 @@
     "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "^5.1.2",
     "@vueless/storybook-dark-mode": "^10.0.7",
-    "dts-bundle-generator": "^10.0.0",
     "husky": "^9.1.7",
     "jsdom": "^31.3.0",
     "oxlint": "^1.98.0",
@@ -73,22 +61,14 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-ga4": "^3.0.1",
-    "rollup": "^4.71.1",
-    "rollup-plugin-copy": "^3.5.0",
-    "rollup-plugin-filesize": "^10.0.0",
     "rollup-plugin-visualizer": "^7.3.0",
-    "sass-embedded": "^1.109.0",
     "storybook": "^11.0.7",
+    "tsdown": "^0.23.11",
     "typescript": "npm:@typescript/typescript6@^6",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0"
-  },
-  "browserslist": [
-    "last 1 chrome version",
-    "last 1 firefox version",
-    "last 1 safari version"
-  ]
+  }
 }

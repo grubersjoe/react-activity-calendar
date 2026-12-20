@@ -5,7 +5,7 @@ export default defineConfig({
   env: {
     browser: true,
   },
-  ignorePatterns: ['build', 'coverage', 'docs', 'examples', 'rollup.config.mjs'],
+  ignorePatterns: ['build', 'coverage', 'docs', 'examples'],
   options: {
     typeAware: true,
     reportUnusedDisableDirectives: 'error',
